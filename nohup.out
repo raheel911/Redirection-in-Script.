@@ -1,0 +1,14 @@
++ echo 'Enter a number:'
+Enter a number:
++ read num
+37_Debugging.sh: line 7: read: read error: 0: Bad file descriptor
++ [[ '' -gt 0 ]]
++ echo 'Zero or Negative number'
+Zero or Negative number
++ echo 'Enter filename:'
+Enter filename:
++ read file
+37_Debugging.sh: line 18: read: read error: 0: Bad file descriptor
++ [[ -f '' ]]
++ echo 'File not found'
+File not found

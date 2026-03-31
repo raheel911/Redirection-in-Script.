@@ -1,0 +1,7 @@
+PING www.google.com (2001:4860:482c:7700::) 56 data bytes
+64 bytes from 2001:4860:482c:7700::: icmp_seq=1 ttl=111 time=137 ms
+64 bytes from 2001:4860:482c:7700::: icmp_seq=2 ttl=111 time=123 ms
+
+--- www.google.com ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 122.837/129.952/137.068/7.115 ms
